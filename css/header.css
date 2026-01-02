@@ -1,0 +1,15 @@
+.rah{
+    color: brown;
+    border: 10px solid purple;
+    background-color: blanchedalmond;
+    padding: 10px;
+    margin: 50px;
+    box-shadow: 10px 20px gray;
+ }
+ .header{
+    height: 500px;
+    background-color: grey;
+    background-image: url(IMG_20240419_161615.jpg);
+    background-size: cover;
+    background-position: center;
+ }
